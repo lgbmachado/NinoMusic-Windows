@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NinoMusicServer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6a7320a5bc1ebe794e4658d6acfb98c8d524625")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+44f8b90223c31e1697a1b339b995cb46942df61f")]
 [assembly: System.Reflection.AssemblyProductAttribute("NinoMusicServer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NinoMusicServer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

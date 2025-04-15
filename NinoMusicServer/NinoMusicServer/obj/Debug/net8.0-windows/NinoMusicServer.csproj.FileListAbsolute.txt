@@ -34,3 +34,4 @@ C:\Users\lgbma\OneDrive\Documentos\Desenvolvimento\NinoMusic\Windows\NinoMusicSe
 C:\Users\lgbma\OneDrive\Documentos\Desenvolvimento\NinoMusic\Windows\NinoMusicServer\NinoMusicServer\obj\Debug\net8.0-windows\NinoMusicServer.pdb
 C:\Users\lgbma\OneDrive\Documentos\Desenvolvimento\NinoMusic\Windows\NinoMusicServer\NinoMusicServer\obj\Debug\net8.0-windows\NinoMusicServer.genruntimeconfig.cache
 C:\Users\lgbma\OneDrive\Documentos\Desenvolvimento\NinoMusic\Windows\NinoMusicServer\NinoMusicServer\obj\Debug\net8.0-windows\ref\NinoMusicServer.dll
+C:\Users\lgbma\OneDrive\Documentos\Desenvolvimento\NinoMusic\Windows\NinoMusicServer\NinoMusicServer\obj\Debug\net8.0-windows\NinoMusicServer.csproj.AssemblyReference.cache

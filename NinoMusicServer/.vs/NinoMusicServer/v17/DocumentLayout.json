@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\lgbma\\OneDrive\\Documentos\\Desenvolvimento\\NinoMusic\\Windows\\NinoMusicServer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{283AA1DF-4F20-4277-8652-EA2DE2248A88}|NinoMusicServer\\NinoMusicServer.csproj|c:\\users\\lgbma\\onedrive\\documentos\\desenvolvimento\\ninomusic\\windows\\ninomusicserver\\ninomusicserver\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{283AA1DF-4F20-4277-8652-EA2DE2248A88}|NinoMusicServer\\NinoMusicServer.csproj|solutionrelative:ninomusicserver\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{283AA1DF-4F20-4277-8652-EA2DE2248A88}|NinoMusicServer\\NinoMusicServer.csproj|c:\\users\\lgbma\\onedrive\\documentos\\desenvolvimento\\ninomusic\\windows\\ninomusicserver\\ninomusicserver\\services\\musicfiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{283AA1DF-4F20-4277-8652-EA2DE2248A88}|NinoMusicServer\\NinoMusicServer.csproj|solutionrelative:ninomusicserver\\services\\musicfiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +19,15 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "frmMain.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\lgbma\\OneDrive\\Documentos\\Desenvolvimento\\NinoMusic\\Windows\\NinoMusicServer\\NinoMusicServer\\frmMain.cs",
-              "RelativeDocumentMoniker": "NinoMusicServer\\frmMain.cs",
-              "ToolTip": "C:\\Users\\lgbma\\OneDrive\\Documentos\\Desenvolvimento\\NinoMusic\\Windows\\NinoMusicServer\\NinoMusicServer\\frmMain.cs [Projeto]",
-              "RelativeToolTip": "NinoMusicServer\\frmMain.cs [Projeto]",
+              "Title": "MusicFiles.cs",
+              "DocumentMoniker": "C:\\Users\\lgbma\\OneDrive\\Documentos\\Desenvolvimento\\NinoMusic\\Windows\\NinoMusicServer\\NinoMusicServer\\Services\\MusicFiles.cs",
+              "RelativeDocumentMoniker": "NinoMusicServer\\Services\\MusicFiles.cs",
+              "ToolTip": "C:\\Users\\lgbma\\OneDrive\\Documentos\\Desenvolvimento\\NinoMusic\\Windows\\NinoMusicServer\\NinoMusicServer\\Services\\MusicFiles.cs",
+              "RelativeToolTip": "NinoMusicServer\\Services\\MusicFiles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-08T22:25:05.971Z",
-              "EditorCaption": " [Projeto]"
+              "WhenOpened": "2025-04-15T19:16:44.38Z",
+              "EditorCaption": ""
             }
           ]
         }
